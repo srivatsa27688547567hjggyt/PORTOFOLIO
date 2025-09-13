@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N. Srivatsa | AI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            scroll-behavior: smooth;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-gray-900/80 backdrop-blur-md fixed w-full z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-blue-400 font-bold text-xl">N.SRIVATSA</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="nav-link text-gray-300 hover:text-white px-3 py-2">About</a>
+                        <a href="#skills" class="nav-link text-gray-300 hover:text-white px-3 py-2">Skills</a>
+                        <a href="#projects" class="nav-link text-gray-300 hover:text-white px-3 py-2">Projects</a>
+                        <a href="#certifications" class="nav-link text-gray-300 hover:text-white px-3 py-2">Certifications</a>
+                        <a href="#contact" class="nav-link text-gray-300 hover:text-white px-3 py-2">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2 rounded-md text-gray-400 hover:text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden fixed inset-0 z-40 bg-gray-900/95 backdrop-blur-lg pt-20">
+        <div class="flex flex-col items-center space-y-8 p-4">
+            <a href="#about" class="block text-gray-300 hover:text-white text-xl">About</a>
+            <a href="#skills" class="block text-gray-300 hover:text-white text-xl">Skills</a>
+            <a href="#projects" class="block text-gray-300 hover:text-white text-xl">Projects</a>
+            <a href="#certifications" class="block text-gray-300 hover:text-white text-xl">Certifications</a>
+            <a href="#contact" class="block text-gray-300 hover:text-white text-xl">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    Hi, I'm <span class="text-blue-400">N. Srivatsa</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-gray-300">
+                    AI Developer & Automation Specialist
+                </h2>
+                <p class="text-lg text-gray-300 mb-8">
+                    Building cloud-ready, production-grade automation systems and intelligent solutions. 
+                    Currently pursuing a Diploma in Computer Science & Engineering from Nellore, India.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition duration-300">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="border border-blue-400 text-blue-400 hover:bg-blue-400/10 px-6 py-3 rounded-lg font-medium transition duration-300">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div data-aos="fade-left" class="flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-blue-400/30">
+                    <img src="https://huggingface.co/spaces/srtivatsa/srivatsa-nanduri/resolve/main/images/ChatGPT%20Image%20Sep%2013,%202025,%2012_43_47%20PM.png" alt="N. Srivatsa" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-gray-800/50 rounded-xl my-12">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-4">Technical Skills</h2>
+            <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            <!-- Programming Languages -->
+            <div data-aos="fade-up" class="skill-card bg-gray-800 p-6 rounded-lg transition duration-300">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="code" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Languages</h3>
+                </div>
+                <ul class="space-y-2 text-gray-300">
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Python</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> C</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Core Java</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> SQL</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> HTML/CSS/JS</li>
+                </ul>
+            </div>
+
+            <!-- Frameworks -->
+            <div data-aos="fade-up" data-aos-delay="100" class="skill-card bg-gray-800 p-6 rounded-lg transition duration-300">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="layers" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Frameworks</h3>
+                </div>
+                <ul class="space-y-2 text-gray-300">
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> FastAPI</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Flask</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Streamlit</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> n8n</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> crewai</li>
+                </ul>
+            </div>
+
+            <!-- Databases -->
+            <div data-aos="fade-up" data-aos-delay="200" class="skill-card bg-gray-800 p-6 rounded-lg transition duration-300">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="database" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Databases</h3>
+                </div>
+                <ul class="space-y-2 text-gray-300">
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> SQLite</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> PostgreSQL</li>
+                </ul>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div data-aos="fade-up" data-aos-delay="300" class="skill-card bg-gray-800 p-6 rounded-lg transition duration-300">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="tool" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Tools & Platforms</h3>
+                </div>
+                <ul class="space-y-2 text-gray-300">
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Git/GitHub</li>
+                    <li class="flex items-center"><i data-feather="chevron-right" class="w-4 h-4 mr-2 text-blue-400"></i> Vercel</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-4">Featured Projects</h2>
+            <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse" data-aos="fade-up">
+                <thead>
+                    <tr class="bg-gray-800 text-left">
+                        <th class="py-4 px-6 font-semibold text-gray-300">Project Name</th>
+                        <th class="py-4 px-6 font-semibold text-gray-300">Description</th>
+                        <th class="py-4 px-6 font-semibold text-gray-300">Tech Stack</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-700">
+                    <!-- CyberSentinel -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">CyberSentinel</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            AI-powered cybersecurity monitoring tool with anomaly detection, VirusTotal integration, real-time logs, and AI explanations
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Python, FastAPI, Isolation Forest, VirusTotal API, crewai
+                        </td>
+                    </tr>
+                    
+                    <!-- BizTracker -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">BizTracker</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Business transaction & analytics tracking system with clean UI
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Python, Streamlit, SQLite
+                        </td>
+                    </tr>
+                    
+                    <!-- HBAG -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">HBAG</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Vimana-inspired hoverboard prototype using gyroscopic stabilization
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Microcontrollers, IoT
+                        </td>
+                    </tr>
+                    
+                    <!-- Temple Clash -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">Temple Clash: Mini Wars</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            3D top-down shooter game inspired by ancient temple themes
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Godot Engine
+                        </td>
+                    </tr>
+                    
+                    <!-- The Lost Signal -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">The Lost Signal</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Found-footage-style tech thriller short film
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Storyboarding, Video Editing
+                        </td>
+                    </tr>
+                    
+                    <!-- DIY Builds -->
+                    <tr class="project-card hover:bg-gray-800/50 transition duration-300">
+                        <td class="py-4 px-6 font-medium">DIY Builds & Experiments</td>
+                        <td class="py-4 px-6 text-gray-300">
+                            PC building, IoT automation projects, electronic repairs
+                        </td>
+                        <td class="py-4 px-6 text-gray-300">
+                            Microcontrollers, Hardware Prototyping
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-gray-800/50 rounded-xl my-12">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-4">Certifications</h2>
+            <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-aos="fade-up">
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">ServiceNow Administrator</h3>
+                </div>
+                <p class="text-gray-300">Certified in ServiceNow platform administration and configuration.</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Python Programming</h3>
+                </div>
+                <p class="text-gray-300">Certified in Python programming fundamentals and advanced concepts.</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">C Programming</h3>
+                </div>
+                <p class="text-gray-300">Certified in C programming language and system programming concepts.</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">MySQL</h3>
+                </div>
+                <p class="text-gray-300">Certified in database design and SQL querying with MySQL.</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">Frontend Web Development</h3>
+                </div>
+                <p class="text-gray-300">Certified in HTML, CSS, and JavaScript for modern web development.</p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-blue-500/10">
+                        <i data-feather="award" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="ml-3 text-xl font-semibold">AI Prompt Engineering</h3>
+                </div>
+                <p class="text-gray-300">Certified in designing effective prompts for AI systems and LLMs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1">
+            <div data-aos="fade-right">
+                <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="p-3 rounded-full bg-blue-500/10 mr-4">
+                            <i data-feather="mail" class="text-blue-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Email</h4>
+                            <a href="mailto:srivatsananduri123@gmail.com" class="text-gray-300 hover:text-blue-400 transition">srivatsananduri123@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="p-3 rounded-full bg-blue-500/10 mr-4">
+                            <i data-feather="phone" class="text-blue-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Phone</h4>
+                            <a href="tel:+919949357594" class="text-gray-300 hover:text-blue-400 transition">+91 9949357594</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="p-3 rounded-full bg-blue-500/10 mr-4">
+                            <i data-feather="map-pin" class="text-blue-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Location</h4>
+                            <p class="text-gray-300">Nellore, Andhra Pradesh, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10">
+                    <h4 class="font-medium mb-4">Connect with me</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="p-3 rounded-full bg-gray-800 hover:bg-blue-500/10 transition">
+                            <i data-feather="github" class="text-blue-400"></i>
+                        </a>
+                        <a href="#" class="p-3 rounded-full bg-gray-800 hover:bg-blue-500/10 transition">
+                            <i data-feather="linkedin" class="text-blue-400"></i>
+                        </a>
+                        <a href="#" class="p-3 rounded-full bg-gray-800 hover:bg-blue-500/10 transition">
+                            <i data-feather="twitter" class="text-blue-400"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-blue-400 font-bold text-xl">N.SRIVATSA</span>
+                    <p class="text-gray-400 mt-2">AI Developer & Automation Specialist</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#about" class="text-gray-400 hover:text-white transition">About</a>
+                    <a href="#skills" class="text-gray-400 hover:text-white transition">Skills</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white transition">Projects</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>© 2023 N. Srivatsa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-button').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('.mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+    </script>
+</body>
+</html>
